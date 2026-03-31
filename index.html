@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noctilum</title>
+
+<link rel="icon" type="image/png" href="./src/img/iconnoctilum.png">
+<link rel="stylesheet" href="./src/css/style.css">
+
+</head>
+
+<body>
+
+<!-- ENTRADA -->
+<div id="entrada">
+    <div class="lua-entrada" onclick="entrarSite()"></div>
+</div>
+
+<!-- FUNDO -->
+<div id="background"></div>
+
+<!-- MENU -->
+<div class="menu">
+
+<div class="menu-item" onclick="trocarSecao('inicio')">
+<img src="./src/img/noctilumL.png">
+</div>
+
+<div class="menu-item" onclick="trocarSecao('cronista')">
+<img src="./src/img/cronistaL.png">
+</div>
+
+<div class="menu-item" onclick="trocarSecao('design')">
+<img src="./src/img/redesL.png">
+</div>
+
+<div class="menu-item" onclick="trocarSecao('fragmentos')">
+<img src="./src/img/fragmentosL.png">
+</div>
+
+<div class="menu-item" onclick="trocarSecao('sobre')">
+<img src="./src/img/sobreL.png">
+</div>
+
+</div>
+
+<!-- CONTEÚDO -->
+<div class="container">
+
+<!-- INICIO -->
+<section id="inicio" class="secao ativa" data-bg="./src/img/inicio.png">
+<img src="./src/img/Noctilum.png" class="logo">
+</section>
+
+<!-- CRONISTA -->
+<section id="cronista" class="secao" data-bg="./src/img/cronista.png">
+
+<h2>A Cronista</h2>
+
+<div class="carrossel">
+
+<button class="seta" onclick="voltarLivro()">
+<img src="./src/img/esquerda.png">
+</button>
+
+<div class="livros">
+
+<div class="livro">
+<img src="./src/img/luz no vale.png">
+
+<a href="https://www.amazon.com.br/dp/B0GR1BC461" target="_blank" class="btn">Kindle</a>
+<a href="https://www.amazon.com/dp/B0GTPHXK7W" target="_blank" class="btn">Amazon</a>
+<a href="https://clubedeautores.com.br/livro/luz-no-vale-da-sombra-2" target="_blank" class="btn">Clubede Autores</a>
+</div>
+
+<div class="livro">
+<img src="./src/img/Silencio e Segredo.jpg">
+
+<a href="https://www.amazon.com.br/dp/B0FPMWGM7F" class="btn">Kindle</a>
+<a href="https://www.amazon.com/dp/B0GSFNRQHK" class="btn">Amazon</a>
+<a href="https://clubedeautores.com.br/livro/entre-silencios-e-segredos-3" class="btn">Clube de Autores</a>
+</div>
+
+<div class="livro">
+<img src="./src/img/Um Cafe Um Amor.jpg">
+
+<a href="https://www.amazon.com.br/dp/B0GSH81XZS" class="btn">Kindle</a>
+<a href="https://www.amazon.com/dp/B0GSFQLM71" class="btn">Amazon</a>
+<a href="https://clubedeautores.com.br/livro/um-cafe-um-amor-e-voce-2" class="btn">Clube de Autores</a>
+</div>
+
+<div class="livro">
+<img src="./src/img/embreve.png">
+
+<a href="#" class="btn">Kindle</a>
+<a href="#" class="btn">Amazon</a>
+<a href="#" class="btn">Clube de Autores</a>
+</div>
+
+<div class="livro">
+<img src="./src/img/embreve.png">
+
+<a href="#" class="btn">Kindle</a>
+<a href="#" class="btn">Amazon</a>
+<a href="#" class="btn">Clube de Autores</a>
+</div>
+
+</div>
+
+<button class="seta" onclick="proximoLivro()">
+<img src="./src/img/direita.png">
+</button>
+
+</div>
+
+</section>
+
+<!-- REDES -->
+<section id="design" class="secao" data-bg="./src/img/redes.png">
+
+<h2>Redes Sociais</h2>
+
+<div class="redes-container">
+
+<div class="box">
+<h3>MakerSketchers</h3>
+<a href="https://www.instagram.com/makersketchers?igsh=eDFqb2RrdTMyaGI0" class="btn">Instagram</a>
+<a href="https://www.tiktok.com/@makersketchers?_r=1&_t=ZS-959Er4lWfNi" class="btn">TikTok</a>
+<a href="https://youtube.com/@makersketchers?si=ozpqMlmZTyqRUbKJ" class="btn">YouTube</a>
+</div>
+
+<div class="box">
+<h3>Noctilum & Escrita</h3>
+<a href="https://www.instagram.com/noctilumvm.oficial?igsh=bGwxZGtwOTEyOXdy" class="btn">Instagram</a>
+<a href="https://www.tiktok.com/@noctilumvm?_r=1&_t=ZS-959Ebvj33sG" class="btn">TikTok Noctilum</a>
+<a href="https://www.tiktok.com/@eloa.sinclair?_r=1&_t=ZS-959Ejp9TpRf" class="btn">TikTok Escritora</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- FRAGMENTOS -->
+<section id="fragmentos" class="secao" data-bg="./src/img/fragmentos.png">
+
+<h2>Fragmentos</h2>
+
+<div class="carrossel">
+
+<button onclick="voltarFragmento()"><img src="./src/img/esquerda.png"></button>
+
+<div class="fragmentos">
+
+<div class="card">
+<img src="./src/img/embreve.png">
+</div>
+
+<div class="card">
+<img src="./src/img/embreve.png">
+</div>
+
+<div class="card">
+<img src="./src/img/embreve.png">
+</div>
+
+<div class="card">
+<img src="./src/img/embreve.png">
+</div>
+
+<div class="card">
+<img src="./src/img/embreve.png">
+</div>
+
+<div class="card">
+<img src="./src/img/embreve.png">
+</div>
+
+</div>
+
+<button onclick="proximoFragmento()"><img src="./src/img/direita.png"></button>
+
+</div>
+
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="secao" data-bg="./src/img/sobre.png">
+
+<h2>Sobre</h2>
+
+<p>
+Noctilum é um universo criado para transformar ideias cósmicas em histórias reais.
+Cada estrela, lua e planeta representa diferentes caminhos, emoções e mundos.
+Aqui, tudo faz parte de algo maior.
+</p>
+
+</section>
+
+</div>
+
+<script src="./src/Js/Noctilum.js"></script>
+
+</body>
+</html>

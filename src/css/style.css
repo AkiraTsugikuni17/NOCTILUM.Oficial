@@ -1,0 +1,284 @@
+body{
+margin:0;
+font-family:sans-serif;
+background:black;
+color:white;
+overflow:hidden;
+}
+
+/* ================= ENTRADA ================= */
+
+#entrada{
+position:fixed;
+width:100%;
+height:100vh;
+background:url('../img/fundoinicio.png') center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.lua-entrada{
+width:180px;
+height:180px;
+border-radius:50%;
+
+background:url("../img/Lua.png") center/cover no-repeat;
+
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+.lua-entrada:hover{
+transform:scale(1.05);
+box-shadow:
+0 0 80px #6900AA,
+0 0 150px #000795;
+}
+
+/* ================= FUNDO ================= */
+
+#background{
+position:fixed;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+z-index:-1;
+}
+
+/* ================= MENU ================= */
+
+.menu{
+position:fixed;
+left:0;
+top:50%;
+transform:translateY(-50%);
+display:flex;
+flex-direction:column;
+gap:20px;
+padding:20px;
+z-index:10;
+}
+
+.menu-item {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden; /* 🔥 ESSA LINHA É A CHAVE */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(105, 0, 170, 0.2);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 🔥 faz encaixar perfeito */
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+width:100%;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* ================= SEÇÕES ================= */
+
+.secao{
+display:none;
+flex-direction:column;
+align-items:center;
+text-align:center;
+gap:20px;
+}
+
+.secao.ativa{
+display:flex;
+}
+
+.secao p{
+max-width:600px;
+margin:0 auto;
+line-height:1.6;
+}
+
+/* ================= LOGO ================= */
+
+.logo{
+max-width:500px;
+width:90%;
+}
+
+/* ================= BOTÕES ================= */
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+border:1px solid rgba(105,0,170,0.5);
+color:white;
+text-decoration:none;
+border-radius:8px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:rgba(105,0,170,0.3);
+}
+
+/* ================= CARROSSEL ================= */
+
+.carrossel{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.carrossel button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carrossel button img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* 👇 ISSO RESOLVE O PROBLEMA DOS LIVROS */
+.livros {
+    display: flex;
+    gap: 20px;
+
+    overflow: hidden; /* importante */
+    width: 700px; /* controla quantos aparecem */
+}
+
+.livro {
+    min-width: 200px;
+}
+
+/* 👇 FRAGMENTOS IGUAL */
+.fragmentos {
+    display: flex;
+    gap: 20px;
+
+    overflow: hidden;
+    width: 700px;
+}
+
+.card {
+    min-width: 200px;
+    height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ================= LIVROS ================= */
+
+.livro{
+min-width:220px;
+
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(105,0,170,0.4);
+padding:20px;
+border-radius:16px;
+
+backdrop-filter:blur(10px);
+
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:10px;
+}
+
+.livro img{
+width:200px;
+height:300px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* ================= FRAGMENTOS ================= */
+
+.card{
+min-width:220px;
+
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(105,0,170,0.4);
+border-radius:16px;
+
+backdrop-filter:blur(10px);
+
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.card img{
+width:200px;
+height:300px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* ================= SETAS ================= */
+
+.seta{
+background:none;
+border:none;
+cursor:pointer;
+display:flex;
+align-items:center;
+}
+
+.seta img{
+width:40px;
+}
+
+/* ================= REDES ================= */
+
+.redes-container{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.box{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(105,0,170,0.4);
+
+padding:30px;
+border-radius:20px;
+
+backdrop-filter:blur(10px);
+
+display:flex;
+flex-direction:column;
+gap:10px;
+min-width:220px;
+}
